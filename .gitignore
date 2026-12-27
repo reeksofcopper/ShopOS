@@ -1,0 +1,39 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local databases and business records
+*.db
+*.sqlite
+*.sqlite3
+data/
+backups/
+exports/
+*.xlsx
+*.xls
+*.csv
+
+# Logs and runtime files
+logs/
+*.log
+*.pid
+*.lock
+
+# Dependencies and build output
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.next/
+dist/
+build/
+coverage/
+
+# Local machine settings
+shopos-settings.bat
+.DS_Store
+Thumbs.db
